@@ -11,14 +11,16 @@ html {
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: #071426;
-  color: #f3f7ff;
+  background: #061329;
 }
 
-a {
-  text-decoration: none;
-}
-
-button {
+button,
+input,
+textarea {
   font-family: inherit;
+}
+
+::selection {
+  background: #65c8ff;
+  color: #061329;
 }
